@@ -1,4 +1,4 @@
-// Paso3: Usar  fetch  con  promesas  para  leer  datos  de  una  API:  crear  una  función  cargarUsuario(),  consultar  al  API  jsonplaceholder sobre el usuario 10, convertir la respuesta a JSON y mostrar en consola el name, username y el email del usuario
+// Alumno: TU NOMBRE - Colaboré con: IA
 
 function cargarUsuario() {
   const url = "https://jsonplaceholder.typicode.com/users/10";
@@ -10,11 +10,14 @@ function cargarUsuario() {
       console.log("Name:", data.name);
       console.log("Username:", data.username);
       console.log("Email:", data.email);
+
+      const resultado = document.getElementById("resultado");
+      resultado.textContent =
+        `Nombre: ${data.name} | Usuario: ${data.username} | Email: ${data.email}`;
     })
     .catch((error) => {
       console.error("Error al cargar usuario (paso 3):", error);
     });
 }
-
 
 cargarUsuario();
